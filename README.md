@@ -78,7 +78,7 @@ Why text: claude.ai checks every stored file before an artifact can be shared pu
 
 How the artifact differs from the web edition:
 
-- **Guide:** it uses Claude through the viewer's claude.ai account, with no key needed. Gemini Nano isn't available inside an artifact.
+- **Guide:** it uses Claude through the viewer's claude.ai account, with no key needed. Gemini Nano isn't available inside an artifact. claude.ai lends Claude this way only to the owner and people the artifact is shared with by name; someone who opens the public link gets nothing, so the guide tells them so, gives Ken's address for being added, and links the web edition.
 - **No camera or microphone:** the artifact frame refuses them.
 - **Graphics chip needed:** only the 4-bit files are stored, and they need WebGPU.
 
